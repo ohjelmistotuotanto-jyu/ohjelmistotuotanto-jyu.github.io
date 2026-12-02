@@ -203,7 +203,7 @@ Sprintin maksimi on 2.5 pistettä.
 
 #### Loppudemo ja sprintin 3 päättyminen
 
-Loppudemot pidetään 17.12. luennolla. Demossa on aikaa max 15 minuuttia per ryhmä. Demon lopussa ryhmä kertoo lyhyesti kokemuksistaan: mikä onnistui hyvin ja mihin jäi parantamisen varaa.
+Loppudemot pidetään {{site.luennot[16]}} luennolla. Demossa on aikaa max 15 minuuttia per ryhmä. Demon lopussa ryhmä kertoo lyhyesti kokemuksistaan: mikä onnistui hyvin ja mihin jäi parantamisen varaa.
 
 
 #### Vertaispalaute
